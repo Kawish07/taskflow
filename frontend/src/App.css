@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4f6fb;
+  color: #20243a;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background: #20243a;
+  color: white;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h2 {
+  margin: 0;
+}
+
+.dashboard {
+  max-width: 950px;
+  margin: 45px auto;
+  padding: 0 20px;
+}
+
+.dashboard > p {
+  color: #70778b;
+}
+
+.task-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin: 30px 0;
+}
+
+.summary-card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #00000008;
+}
+
+.summary-card h3 {
+  font-size: 28px;
+  margin: 0 0 8px;
+}
+
+.summary-card p {
+  margin: 0;
+  color: #70778b;
+}
+
+.task-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.task-form input,
+.task-form select,
+.search-input,
+.task-details select {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: white;
+  font-size: 14px;
+}
+
+.task-form input {
+  flex: 1;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  padding: 11px 16px;
+  cursor: pointer;
+  color: white;
+  background: #4f46e5;
+}
+
+.search-input {
+  width: 100%;
+  margin: 5px 0 20px;
+}
+
+.task-list {
+  display: grid;
+  gap: 12px;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  background: white;
+  padding: 18px;
+  border-radius: 10px;
+}
+
+.task-details {
+  flex: 1;
+}
+
+.task-details h3 {
+  margin: 0 0 8px;
+}
+
+.task-details p {
+  color: #70778b;
+  font-size: 14px;
+}
+
+.task-details select {
+  margin-top: 5px;
+}
+
+.task-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.delete-btn {
+  background: #dc3545;
+}
+
+.edit-btn {
+  background: #64748b;
+}
+
+.empty-message {
+  color: #70778b;
+}
+
+.error-message {
+  color: #dc3545;
+}
+
+@media (max-width: 650px) {
+  .task-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .task-form {
+    flex-direction: column;
+  }
+
+  .task-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
